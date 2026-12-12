@@ -11,7 +11,7 @@
   "schema": "mathesis.paper-targets.v1",
   "targets": {
     "proposition": {
-      "kind": "open-question",
+      "kind": "written-result",
       "reading": {
         "en": {
           "statement": "For each nonempty binary word $w$ and each integer $n\\ge 1$, let $\\Omega_n^w$ be the set of length-$n$ binary words that do not contain $w$ as a contiguous factor. Write $|v|_1$ for the number of ones in $v$ and set\n$$\n\\rho_n^w=\\frac{\\sum_{v\\in\\Omega_n^w}|v|_1}{n|\\Omega_n^w|}.\n$$\nLet $\\rho^w$ denote the limit of $\\rho_n^w$ as $n\\to\\infty$ when it exists.\n\nFor every integer $k\\ge 1$, let $u_k=10^{k-1}$ and let $\\operatorname{rev}(u_k)$ be its reversal. Do the limits $\\rho^w$ exist for every $w\\in\\{0,1\\}^k$, with both inequalities\n$$\n\\rho^w\\le\\rho^{u_k}\\qquad\\text{and}\\qquad\\rho^w\\le\\rho^{\\operatorname{rev}(u_k)}.\n$$\nholding for every such $w$?",
@@ -30,11 +30,11 @@
           "Balázs Maga",
           "Jacob Richey"
         ],
-        "locator": "arXiv:2606.06655v2, §5.3, “Extremal ρ values,” opening sentence, printed and PDF p. 19.",
+        "locator": "Opening sentence of Section Five dot Three on printed and PDF page nineteen of arXiv 2606.06655 version two.",
         "path": "README.md",
-        "prior_credit": "Bóna, Maga and Richey posed the question and noted after Corollary 2.11 that reversal preserves the limiting frequency.",
-        "revision": "8527adbd5d76859e9d0e55ce0e1eb7bb95e0d094",
-        "sha256": "2eaa213893fb28571caa5c38caf234e9a1a3bab0abec0d2027408d61ce1e045c"
+        "prior_credit": "Miklós Bóna, Balázs Maga and Jacob Richey pose the comparison and establish reversal symmetry. Their Example Two dot Ten and Fact Three dot One, together with bit complementation, imply a counterexample at length two. Forbidding two zeros gives a limiting frequency above one half, while both proposed words give one half. TrureTuring formally refutes the full assertion at length one by comparing the limits for forbidding one and forbidding zero.",
+        "revision": "6df61d3d79eef473ed51586fa8837fb3c1079031",
+        "sha256": "4b2baa1d62b4e032d947680afe262661eb38c9c7f35009c94cb7574119f2792a"
       },
       "state": "preparing",
       "target_digest": "8889ee21e81906c4fc81607628262d9ada18f800bf8f3a161d6203c4a02eb014"
